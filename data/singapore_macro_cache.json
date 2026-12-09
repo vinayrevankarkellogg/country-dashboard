@@ -1,10 +1,10 @@
 {
   "country": "Singapore",
   "refresh_schedule": "Scheduled daily at 09:00 SGT (01:00 UTC) + automatic 6-hour live TTL check",
-  "last_attempt_utc": "2026-12-08T11:41:09.619402+00:00",
-  "last_attempt_sgt": "2026-12-08 19:41:09 SGT",
-  "last_successful_refresh_utc": "2026-12-08T11:41:09.619402+00:00",
-  "last_successful_refresh_sgt": "2026-12-08 19:41:09 SGT",
+  "last_attempt_utc": "2026-12-09T12:24:26.241122+00:00",
+  "last_attempt_sgt": "2026-12-09 20:24:26 SGT",
+  "last_successful_refresh_utc": "2026-12-09T12:24:26.241122+00:00",
+  "last_successful_refresh_sgt": "2026-12-09 20:24:26 SGT",
   "partial_errors": {},
   "indicators": {
     "usd_sgd": {
@@ -34,9 +34,9 @@
       "quotation_convention": "Direct quote in Singapore: Singapore Dollars (SGD) per 1 US Dollar (USD). An upward move indicates SGD depreciation; a downward move indicates SGD appreciation. An indirect reciprocal view (USD per 1 SGD) is also available.",
       "transformation_notes": "YoY Appreciation (%) is computed as (S_{t-12} / S_t - 1) * 100 on SGD/USD so positive values indicate SGD appreciation. Daily chart overlays a 21-business-day (~1-month) moving average.",
       "source_last_updated": "13/11/2026",
-      "latest_observation_date": "2026 Oct (MAS Monthly) | 2026-12-07 (ECB Daily)",
+      "latest_observation_date": "2026 Oct (MAS Monthly) | 2026-12-08 (ECB Daily)",
       "latest_observation_primary": "2026 Oct",
-      "latest_observation_daily": "2026-12-07",
+      "latest_observation_daily": "2026-12-08",
       "monthly_records": [
         {
           "period": "1988 Jan",
@@ -23833,11 +23833,18 @@
           "usd_per_sgd": 0.7732755954222086,
           "ma_30d": 1.2892761904761905,
           "yoy_appreciation_pct": 0.22424992267244814
+        },
+        {
+          "date": "2026-12-08",
+          "sgd_per_usd": 1.2934,
+          "usd_per_sgd": 0.7731560228854182,
+          "ma_30d": 1.289909523809524,
+          "yoy_appreciation_pct": -0.02319468068657793
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-08T11:41:09.619402+00:00",
-      "last_refreshed_sgt": "2026-12-08 19:41:09 SGT"
+      "last_refreshed_utc": "2026-12-09T12:24:26.241122+00:00",
+      "last_refreshed_sgt": "2026-12-09 20:24:26 SGT"
     },
     "effective_fx": {
       "id": "effective_fx",
@@ -27018,8 +27025,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-08T11:41:09.619402+00:00",
-      "last_refreshed_sgt": "2026-12-08 19:41:09 SGT"
+      "last_refreshed_utc": "2026-12-09T12:24:26.241122+00:00",
+      "last_refreshed_sgt": "2026-12-09 20:24:26 SGT"
     },
     "real_gdp": {
       "id": "real_gdp",
@@ -29735,8 +29742,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-08T11:41:09.619402+00:00",
-      "last_refreshed_sgt": "2026-12-08 19:41:09 SGT"
+      "last_refreshed_utc": "2026-12-09T12:24:26.241122+00:00",
+      "last_refreshed_sgt": "2026-12-09 20:24:26 SGT"
     },
     "nodx": {
       "id": "nodx",
@@ -37965,8 +37972,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-08T11:41:09.619402+00:00",
-      "last_refreshed_sgt": "2026-12-08 19:41:09 SGT"
+      "last_refreshed_utc": "2026-12-09T12:24:26.241122+00:00",
+      "last_refreshed_sgt": "2026-12-09 20:24:26 SGT"
     }
   }
 }
