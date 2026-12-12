@@ -1,10 +1,10 @@
 {
   "country": "Singapore",
   "refresh_schedule": "Scheduled daily at 09:00 SGT (01:00 UTC) + automatic 6-hour live TTL check",
-  "last_attempt_utc": "2026-12-11T16:07:29.483771+00:00",
-  "last_attempt_sgt": "2026-12-12 00:07:29 SGT",
-  "last_successful_refresh_utc": "2026-12-11T16:07:29.483771+00:00",
-  "last_successful_refresh_sgt": "2026-12-12 00:07:29 SGT",
+  "last_attempt_utc": "2026-12-12T15:24:32.397278+00:00",
+  "last_attempt_sgt": "2026-12-12 23:24:32 SGT",
+  "last_successful_refresh_utc": "2026-12-12T15:24:32.397278+00:00",
+  "last_successful_refresh_sgt": "2026-12-12 23:24:32 SGT",
   "partial_errors": {},
   "indicators": {
     "usd_sgd": {
@@ -23864,8 +23864,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-11T16:07:29.483771+00:00",
-      "last_refreshed_sgt": "2026-12-12 00:07:29 SGT"
+      "last_refreshed_utc": "2026-12-12T15:24:32.397278+00:00",
+      "last_refreshed_sgt": "2026-12-12 23:24:32 SGT"
     },
     "effective_fx": {
       "id": "effective_fx",
@@ -27046,8 +27046,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-11T16:07:29.483771+00:00",
-      "last_refreshed_sgt": "2026-12-12 00:07:29 SGT"
+      "last_refreshed_utc": "2026-12-12T15:24:32.397278+00:00",
+      "last_refreshed_sgt": "2026-12-12 23:24:32 SGT"
     },
     "real_gdp": {
       "id": "real_gdp",
@@ -29763,8 +29763,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-11T16:07:29.483771+00:00",
-      "last_refreshed_sgt": "2026-12-12 00:07:29 SGT"
+      "last_refreshed_utc": "2026-12-12T15:24:32.397278+00:00",
+      "last_refreshed_sgt": "2026-12-12 23:24:32 SGT"
     },
     "nodx": {
       "id": "nodx",
@@ -37993,8 +37993,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-11T16:07:29.483771+00:00",
-      "last_refreshed_sgt": "2026-12-12 00:07:29 SGT"
+      "last_refreshed_utc": "2026-12-12T15:24:32.397278+00:00",
+      "last_refreshed_sgt": "2026-12-12 23:24:32 SGT"
     }
   }
 }
