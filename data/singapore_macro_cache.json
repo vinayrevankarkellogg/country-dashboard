@@ -1,10 +1,10 @@
 {
   "country": "Singapore",
   "refresh_schedule": "Scheduled daily at 09:00 SGT (01:00 UTC) + automatic 6-hour live TTL check",
-  "last_attempt_utc": "2026-12-15T20:03:05.318642+00:00",
-  "last_attempt_sgt": "2026-12-16 04:03:05 SGT",
-  "last_successful_refresh_utc": "2026-12-15T20:03:05.318642+00:00",
-  "last_successful_refresh_sgt": "2026-12-16 04:03:05 SGT",
+  "last_attempt_utc": "2026-12-17T06:55:17.219519+00:00",
+  "last_attempt_sgt": "2026-12-17 14:55:17 SGT",
+  "last_successful_refresh_utc": "2026-12-17T06:55:17.219519+00:00",
+  "last_successful_refresh_sgt": "2026-12-17 14:55:17 SGT",
   "partial_errors": {},
   "indicators": {
     "usd_sgd": {
@@ -34,9 +34,9 @@
       "quotation_convention": "Direct quote in Singapore: Singapore Dollars (SGD) per 1 US Dollar (USD). An upward move indicates SGD depreciation; a downward move indicates SGD appreciation. An indirect reciprocal view (USD per 1 SGD) is also available.",
       "transformation_notes": "YoY Appreciation (%) is computed as (S_{t-12} / S_t - 1) * 100 on SGD/USD so positive values indicate SGD appreciation. Daily chart overlays a 21-business-day (~1-month) moving average.",
       "source_last_updated": "14/12/2026",
-      "latest_observation_date": "2026 Nov (MAS Monthly) | 2026-12-15 (ECB Daily)",
+      "latest_observation_date": "2026 Nov (MAS Monthly) | 2026-12-16 (ECB Daily)",
       "latest_observation_primary": "2026 Nov",
-      "latest_observation_daily": "2026-12-15",
+      "latest_observation_daily": "2026-12-16",
       "monthly_records": [
         {
           "period": "1988 Jan",
@@ -23884,11 +23884,18 @@
           "usd_per_sgd": 0.7686985932815743,
           "ma_30d": 1.2926619047619048,
           "yoy_appreciation_pct": -0.7610116073487605
+        },
+        {
+          "date": "2026-12-16",
+          "sgd_per_usd": 1.3027,
+          "usd_per_sgd": 0.7676364473785215,
+          "ma_30d": 1.2933238095238093,
+          "yoy_appreciation_pct": -0.7522837184309572
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-15T20:03:05.318642+00:00",
-      "last_refreshed_sgt": "2026-12-16 04:03:05 SGT"
+      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
+      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
     },
     "effective_fx": {
       "id": "effective_fx",
@@ -27069,8 +27076,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-15T20:03:05.318642+00:00",
-      "last_refreshed_sgt": "2026-12-16 04:03:05 SGT"
+      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
+      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
     },
     "real_gdp": {
       "id": "real_gdp",
@@ -29786,8 +29793,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-15T20:03:05.318642+00:00",
-      "last_refreshed_sgt": "2026-12-16 04:03:05 SGT"
+      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
+      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
     },
     "nodx": {
       "id": "nodx",
@@ -29807,8 +29814,8 @@
       "units": "S$ Billions (rescaled from raw S$ Thousands) & % YoY",
       "quotation_convention": "Not applicable (domestic merchandise export value & YoY growth).",
       "transformation_notes": "Raw figures in S$ Thousands are rescaled to S$ Billions (\u00f7 1,000,000). Includes computed YoY (%) growth, a 3-month moving average (and 3M MA YoY %) to filter lumpy pharmaceutical/electronics shipments, and a 12-month rolling sum.",
-      "source_last_updated": "17/11/2026",
-      "latest_observation_date": "2026 Oct",
+      "source_last_updated": "17/12/2026",
+      "latest_observation_date": "2026 Nov",
       "records": [
         {
           "period": "1978 Jan",
@@ -37975,49 +37982,63 @@
         {
           "period": "2026 Aug",
           "date": "2026-08-01",
-          "nodx_total_sgd_b": 19.393113,
+          "nodx_total_sgd_b": 19.393106,
           "nodx_us_sgd_b": 3.022502,
-          "nodx_china_sgd_b": 3.252516,
+          "nodx_china_sgd_b": 3.252514,
           "nodx_eu_sgd_b": 1.333216,
-          "nodx_malaysia_sgd_b": 1.655407,
+          "nodx_malaysia_sgd_b": 1.655403,
           "nodx_taiwan_sgd_b": 1.846661,
-          "nodx_yoy_pct": 46.03516058578183,
-          "nodx_3m_ma_sgd_b": 19.095660666666664,
-          "nodx_12m_sum_sgd_b": 208.31360999999998,
-          "nodx_3m_ma_yoy_pct": 29.54002929943258
+          "nodx_yoy_pct": 46.03510787396996,
+          "nodx_3m_ma_sgd_b": 19.095658333333333,
+          "nodx_12m_sum_sgd_b": 208.313603,
+          "nodx_3m_ma_yoy_pct": 29.540013470701986
         },
         {
           "period": "2026 Sep",
           "date": "2026-09-01",
-          "nodx_total_sgd_b": 25.020532,
-          "nodx_us_sgd_b": 2.970553,
-          "nodx_china_sgd_b": 3.521334,
-          "nodx_eu_sgd_b": 1.471616,
-          "nodx_malaysia_sgd_b": 1.805918,
-          "nodx_taiwan_sgd_b": 2.30822,
-          "nodx_yoy_pct": 68.31769902354266,
-          "nodx_3m_ma_sgd_b": 21.263954666666667,
-          "nodx_12m_sum_sgd_b": 218.469079,
-          "nodx_3m_ma_yoy_pct": 45.7897242479028
+          "nodx_total_sgd_b": 25.006203,
+          "nodx_us_sgd_b": 2.968115,
+          "nodx_china_sgd_b": 3.520185,
+          "nodx_eu_sgd_b": 1.471303,
+          "nodx_malaysia_sgd_b": 1.805211,
+          "nodx_taiwan_sgd_b": 2.307727,
+          "nodx_yoy_pct": 68.22130521747536,
+          "nodx_3m_ma_sgd_b": 21.259176,
+          "nodx_12m_sum_sgd_b": 218.454743,
+          "nodx_3m_ma_yoy_pct": 45.756960798839465
         },
         {
           "period": "2026 Oct",
           "date": "2026-10-01",
-          "nodx_total_sgd_b": 30.640204,
-          "nodx_us_sgd_b": 5.511929,
-          "nodx_china_sgd_b": 5.265741,
-          "nodx_eu_sgd_b": 2.273798,
-          "nodx_malaysia_sgd_b": 1.883414,
-          "nodx_taiwan_sgd_b": 2.951569,
-          "nodx_yoy_pct": 79.78229002504203,
-          "nodx_3m_ma_sgd_b": 25.017949666666667,
-          "nodx_12m_sum_sgd_b": 232.066334,
-          "nodx_3m_ma_yoy_pct": 66.09328657259641
+          "nodx_total_sgd_b": 30.636331,
+          "nodx_us_sgd_b": 5.51145,
+          "nodx_china_sgd_b": 5.26482,
+          "nodx_eu_sgd_b": 2.273873,
+          "nodx_malaysia_sgd_b": 1.883133,
+          "nodx_taiwan_sgd_b": 2.951434,
+          "nodx_yoy_pct": 79.75956508465758,
+          "nodx_3m_ma_sgd_b": 25.01188,
+          "nodx_12m_sum_sgd_b": 232.048125,
+          "nodx_3m_ma_yoy_pct": 66.05299026940217
+        },
+        {
+          "period": "2026 Nov",
+          "date": "2026-11-01",
+          "nodx_total_sgd_b": 21.425672,
+          "nodx_us_sgd_b": 2.878658,
+          "nodx_china_sgd_b": 3.135448,
+          "nodx_eu_sgd_b": 1.510755,
+          "nodx_malaysia_sgd_b": 1.726338,
+          "nodx_taiwan_sgd_b": 2.378957,
+          "nodx_yoy_pct": 28.33045724399863,
+          "nodx_3m_ma_sgd_b": 25.689402,
+          "nodx_12m_sum_sgd_b": 236.778094,
+          "nodx_3m_ma_yoy_pct": 58.56443483795428
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-15T20:03:05.318642+00:00",
-      "last_refreshed_sgt": "2026-12-16 04:03:05 SGT"
+      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
+      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
     }
   }
 }
