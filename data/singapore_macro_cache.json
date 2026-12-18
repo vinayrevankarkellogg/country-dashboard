@@ -1,10 +1,10 @@
 {
   "country": "Singapore",
   "refresh_schedule": "Scheduled daily at 09:00 SGT (01:00 UTC) + automatic 6-hour live TTL check",
-  "last_attempt_utc": "2026-12-17T06:55:17.219519+00:00",
-  "last_attempt_sgt": "2026-12-17 14:55:17 SGT",
-  "last_successful_refresh_utc": "2026-12-17T06:55:17.219519+00:00",
-  "last_successful_refresh_sgt": "2026-12-17 14:55:17 SGT",
+  "last_attempt_utc": "2026-12-18T06:17:51.564774+00:00",
+  "last_attempt_sgt": "2026-12-18 14:17:51 SGT",
+  "last_successful_refresh_utc": "2026-12-18T06:17:51.564774+00:00",
+  "last_successful_refresh_sgt": "2026-12-18 14:17:51 SGT",
   "partial_errors": {},
   "indicators": {
     "usd_sgd": {
@@ -34,9 +34,9 @@
       "quotation_convention": "Direct quote in Singapore: Singapore Dollars (SGD) per 1 US Dollar (USD). An upward move indicates SGD depreciation; a downward move indicates SGD appreciation. An indirect reciprocal view (USD per 1 SGD) is also available.",
       "transformation_notes": "YoY Appreciation (%) is computed as (S_{t-12} / S_t - 1) * 100 on SGD/USD so positive values indicate SGD appreciation. Daily chart overlays a 21-business-day (~1-month) moving average.",
       "source_last_updated": "14/12/2026",
-      "latest_observation_date": "2026 Nov (MAS Monthly) | 2026-12-16 (ECB Daily)",
+      "latest_observation_date": "2026 Nov (MAS Monthly) | 2026-12-17 (ECB Daily)",
       "latest_observation_primary": "2026 Nov",
-      "latest_observation_daily": "2026-12-16",
+      "latest_observation_daily": "2026-12-17",
       "monthly_records": [
         {
           "period": "1988 Jan",
@@ -23891,11 +23891,18 @@
           "usd_per_sgd": 0.7676364473785215,
           "ma_30d": 1.2933238095238093,
           "yoy_appreciation_pct": -0.7522837184309572
+        },
+        {
+          "date": "2026-12-17",
+          "sgd_per_usd": 1.3017,
+          "usd_per_sgd": 0.7682261657832066,
+          "ma_30d": 1.2938999999999998,
+          "yoy_appreciation_pct": -0.9065068756241912
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
-      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
+      "last_refreshed_utc": "2026-12-18T06:17:51.564774+00:00",
+      "last_refreshed_sgt": "2026-12-18 14:17:51 SGT"
     },
     "effective_fx": {
       "id": "effective_fx",
@@ -23919,8 +23926,8 @@
       "units": "Index (2020 = 100)",
       "quotation_convention": "Indirect trade-weighted effective index (64-economy Broad basket). A rising index indicates broad SGD appreciation against trading partners; REER deflates NEER by relative consumer prices (measuring real price competitiveness).",
       "transformation_notes": "Official BIS index (base 2020 = 100). Optional transformations in the chart include rebasing both indices to 100 at the start of the selected sample window and YoY (%) change to visualize the implied S$NEER appreciation pace.",
-      "source_last_updated": "2026-10",
-      "latest_observation_date": "2026-10",
+      "source_last_updated": "2026-11",
+      "latest_observation_date": "2026-11",
       "records": [
         {
           "period": "1994-01",
@@ -26998,86 +27005,94 @@
           "period": "2026-01",
           "date": "2026-01-01",
           "neer_index": 113.32,
-          "reer_index": 114.22,
+          "reer_index": 114.29,
           "neer_yoy_pct": 0.7916036645023494,
-          "reer_yoy_pct": 0.5546262875253172
+          "reer_yoy_pct": 0.6162514305836808
         },
         {
           "period": "2026-02",
           "date": "2026-02-01",
           "neer_index": 113.47,
-          "reer_index": 114.35,
+          "reer_index": 114.43,
           "neer_yoy_pct": 0.4248163554296802,
-          "reer_yoy_pct": -0.3572673405367821
+          "reer_yoy_pct": -0.28755663994423086
         },
         {
           "period": "2026-03",
           "date": "2026-03-01",
           "neer_index": 113.75,
-          "reer_index": 114.91,
+          "reer_index": 114.98,
           "neer_yoy_pct": 0.6726258960970011,
-          "reer_yoy_pct": 0.30551675977652515
+          "reer_yoy_pct": 0.3666201117318524
         },
         {
           "period": "2026-04",
           "date": "2026-04-01",
           "neer_index": 113.67,
-          "reer_index": 113.86,
+          "reer_index": 113.82,
           "neer_yoy_pct": 0.6641870350690748,
-          "reer_yoy_pct": -0.026341206427260566
+          "reer_yoy_pct": -0.06146281499693762
         },
         {
           "period": "2026-05",
           "date": "2026-05-01",
           "neer_index": 113.57,
-          "reer_index": 114.41,
+          "reer_index": 114.37,
           "neer_yoy_pct": 0.5578183106073942,
-          "reer_yoy_pct": -0.27891571515733515
+          "reer_yoy_pct": -0.31378017955199233
         },
         {
           "period": "2026-06",
           "date": "2026-06-01",
           "neer_index": 113.6,
-          "reer_index": 114.44,
+          "reer_index": 114.39,
           "neer_yoy_pct": 0.6556796030480205,
-          "reer_yoy_pct": 0.08745845723281409
+          "reer_yoy_pct": 0.04372922861639594
         },
         {
           "period": "2026-07",
           "date": "2026-07-01",
           "neer_index": 113.88,
-          "reer_index": 114.39,
+          "reer_index": 114.34,
           "neer_yoy_pct": 0.975350239404138,
-          "reer_yoy_pct": 0.8463369478973748
+          "reer_yoy_pct": 0.8022568985277312
         },
         {
           "period": "2026-08",
           "date": "2026-08-01",
           "neer_index": 114.03,
-          "reer_index": 114.92,
+          "reer_index": 114.87,
           "neer_yoy_pct": 0.8936471420987413,
-          "reer_yoy_pct": 0.7716590669940349
+          "reer_yoy_pct": 0.7278148018239117
         },
         {
           "period": "2026-09",
           "date": "2026-09-01",
           "neer_index": 114.17,
-          "reer_index": 114.89,
+          "reer_index": 114.84,
           "neer_yoy_pct": 1.1965963481652242,
-          "reer_yoy_pct": 0.6659072986944681
+          "reer_yoy_pct": 0.6220976079909013
         },
         {
           "period": "2026-10",
           "date": "2026-10-01",
           "neer_index": 114.38,
-          "reer_index": 114.89,
+          "reer_index": 114.42,
           "neer_yoy_pct": 1.6349742313843896,
-          "reer_yoy_pct": 1.0910690717113924
+          "reer_yoy_pct": 0.6775186977562742
+        },
+        {
+          "period": "2026-11",
+          "date": "2026-11-01",
+          "neer_index": 114.54,
+          "reer_index": 115.05,
+          "neer_yoy_pct": 1.831436699857747,
+          "reer_yoy_pct": 0.9653356735410235
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
-      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
+      "last_refreshed_utc": "2026-12-18T06:17:51.564774+00:00",
+      "last_refreshed_sgt": "2026-12-18 14:17:51 SGT"
     },
     "real_gdp": {
       "id": "real_gdp",
@@ -29793,8 +29808,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
-      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
+      "last_refreshed_utc": "2026-12-18T06:17:51.564774+00:00",
+      "last_refreshed_sgt": "2026-12-18 14:17:51 SGT"
     },
     "nodx": {
       "id": "nodx",
@@ -38037,8 +38052,8 @@
         }
       ],
       "fetch_status": "ok",
-      "last_refreshed_utc": "2026-12-17T06:55:17.219519+00:00",
-      "last_refreshed_sgt": "2026-12-17 14:55:17 SGT"
+      "last_refreshed_utc": "2026-12-18T06:17:51.564774+00:00",
+      "last_refreshed_sgt": "2026-12-18 14:17:51 SGT"
     }
   }
 }
